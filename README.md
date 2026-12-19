@@ -19,7 +19,7 @@ Review support practices with a free local tool from the [Zion App Network](http
 - [AI Readiness Assessment](https://ziontechgroup.com/ai-readiness-assessment/) — AI adoption readiness ([repo](https://github.com/Zion-support/ai-readiness-assessment))
 - [AI Readiness Score](https://ziontechgroup.com/ai-readiness-score/) — quick readiness scoring ([repo](https://github.com/Zion-support/ai-readiness-score))
 - [Managed IT](https://ziontechgroup.com/managed-it/) — managed IT services overview ([repo](https://github.com/Zion-support/managed-it))
-- [IT Asset Lifecycle Tracker](https://ziontechgroup.com/it-asset-lifecycle-tracker/) — ITAM with refresh forecasting ([repo](https://github.com/Zion-support/it-asset-lifecycle-tracker))
+- [IT Asset Lifecycle Tracker](https://ziontechgroup.com/it-asset-lifecycle-tracker/) — fictional example of reviewing assets to keep, renew or replace ([repo](https://github.com/Zion-support/it-asset-lifecycle-tracker))
 
 ## Part of the Zion App Network
 🔗 [Master Directory](https://github.com/Zion-support/zion-app-network) · [Apps Hub](https://github.com/Zion-support/zion-apps-hub) · [Assessment & Readiness Spotlight](https://github.com/Zion-support/zion-support.github.io/blob/main/APP_NETWORK_SPOTLIGHT_ASSESSMENT_TOOLS.md)
