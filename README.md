@@ -1,19 +1,19 @@
 # Managed IT Health Check
 
-Infrastructure, security and operations self-assessment with a scored report — find gaps before they become incidents. Part of the Zion Tech Group App Network.
+A ten-question, browser-based self-assessment for reviewing IT support. The weighted score helps flag answers for human review; it is not an audit, benchmark or certification.
 
-**Live app:** https://ziontechgroup.com/managed-it-health-check/
+**Live app:** [Português (BR)](https://ziontechgroup.com/managed-it-health-check/) · [English](https://ziontechgroup.com/managed-it-health-check/en/) · [Español](https://ziontechgroup.com/managed-it-health-check/es/) · [Français](https://ziontechgroup.com/managed-it-health-check/fr/) · [Deutsch](https://ziontechgroup.com/managed-it-health-check/de/)
 
 ## About
-Managed IT Health Check is a free, browser-based tool from the [Zion App Network](https://ziontechgroup.com/apps/) (700+ open-source AI & IT ops apps). Category: **Assessment & Readiness Tools**.
+Review support practices with a free local tool from the [Zion App Network](https://ziontechgroup.com/apps/). Answers are not sent, saved or exported by this tool.
 
 ## Features
-- Scored self-assessment across infrastructure, security and operations
-- Prioritized gap report with remediation guidance
-- Benchmark against managed-services best practices
-- Exportable PDF-ready summary for leadership
+- Review ten support practices and see a weighted score from 0 to 100.
+- Jump back to answers scoring 40 points or less to check the supporting evidence.
+- Load a built-in fictional example without entering business data.
 
 ## Related apps in the network
+- [FinOps Spend Analyzer](https://ziontechgroup.com/finops-spend-analyzer/en/) — review recurring cloud, AI and software costs in BRL with manually entered or fictional figures.
 - [IT Staffing Calculator](https://ziontechgroup.com/it-staffing-calculator/) — team sizing by SLA & automation ([repo](https://github.com/Zion-support/it-staffing-calculator))
 - [Cybersecurity Risk Assessment](https://ziontechgroup.com/cybersecurity-risk-assessment/) — security posture scoring ([repo](https://github.com/Zion-support/cybersecurity-risk-assessment))
 - [AI Readiness Assessment](https://ziontechgroup.com/ai-readiness-assessment/) — AI adoption readiness ([repo](https://github.com/Zion-support/ai-readiness-assessment))
@@ -27,7 +27,7 @@ Managed IT Health Check is a free, browser-based tool from the [Zion App Network
 ## Links
 - 🏠 Homepage: https://ziontechgroup.com/
 - 🧰 All tools: https://ziontechgroup.com/tools/
-- 💼 Plans: https://ziontechgroup.com/en/plans/ · Discovery $99: https://ziontechgroup.com/discovery/
+- Free online Discovery: https://ziontechgroup.com/en/discovery/ · Paid plans are separate: https://ziontechgroup.com/en/plans/
 
 ---
 Zion Tech Group · Middletown, DE · kleber@ziontechgroup.com
